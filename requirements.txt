@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+aiosqlite
+httpx
+pytest
+pytest-asyncio
