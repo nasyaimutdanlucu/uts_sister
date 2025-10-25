@@ -7,9 +7,3 @@ Sebuah layanan PUB-Sub log aggregator yang menerima event/log dari publisher, da
 -GET /stats: Menampilkan: received, unique_processed, duplicate_dropped, topics, uptime
 -queue: Melakukan dedup berdasarkan (topic, event_id)
 -aggregator(subscriber): Memproses event dari internal
-
-Cara build:
-docker build --no-cache -t utsku .
-
-Cara run:
-docker run --rm -p 8080:8080 -v ${PWD}/data:/app/data --name utsku utsku
